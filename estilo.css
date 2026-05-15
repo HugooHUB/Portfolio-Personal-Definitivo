@@ -1,6 +1,4 @@
-/* ===========================
-   VARIABLES Y RESET
-=========================== */
+
 :root {
     --bg:         #f7f5f0;
     --bg2:        #eeeae0;
@@ -56,9 +54,7 @@ body {
     transition: background-color var(--transition), color var(--transition);
 }
 
-/* ===========================
-   NAVEGACIÓN
-=========================== */
+
 #navbar {
     background-color: var(--nav-bg);
     padding: 0 32px;
@@ -155,9 +151,7 @@ body {
     transition: all var(--transition);
 }
 
-/* ===========================
-   HERO
-=========================== */
+
 .hero {
     min-height: calc(100vh - 64px);
     background-color: var(--nav-bg);
@@ -228,7 +222,7 @@ body {
     flex-wrap: wrap;
 }
 
-/* Decoración hero */
+
 .hero-deco {
     position: relative;
     width: 260px;
@@ -283,9 +277,7 @@ body {
 .d2 { width: 6px;  height: 6px;  bottom: 40px; right: 10px; animation: pulse 2s ease-in-out 0.5s infinite; }
 .d3 { width: 14px; height: 14px; bottom: 10px; left: 10px; background: var(--accent2); animation: pulse 2s ease-in-out 1s infinite; }
 
-/* ===========================
-   BOTONES
-=========================== */
+
 .btn {
     display: inline-block;
     padding: 12px 28px;
@@ -324,9 +316,6 @@ body {
 
 .btn-full { width: 100%; text-align: center; }
 
-/* ===========================
-   SECCIONES GENERALES
-=========================== */
 section {
     padding: 90px 10%;
     max-width: 1100px;
@@ -369,9 +358,7 @@ section {
     line-height: 1;
 }
 
-/* ===========================
-   SOBRE MÍ
-=========================== */
+
 .sobre-grid {
     display: grid;
     grid-template-columns: 1fr 1fr;
@@ -429,9 +416,7 @@ section {
 
 .skills-bloque ul li:last-child { border-bottom: none; }
 
-/* ===========================
-   PROYECTOS
-=========================== */
+
 .proyectos-grid {
     display: grid;
     grid-template-columns: 1fr 1fr;
@@ -525,9 +510,7 @@ section {
     transition: background var(--transition);
 }
 
-/* ===========================
-   CONTACTO
-=========================== */
+
 .contacto-grid {
     display: grid;
     grid-template-columns: 1fr 1.5fr;
@@ -617,9 +600,7 @@ input.error-campo, textarea.error-campo {
 
 .oculto { display: none; }
 
-/* ===========================
-   FOOTER
-=========================== */
+
 footer {
     background: var(--nav-bg);
     padding: 36px 10%;
@@ -648,9 +629,6 @@ footer p {
 
 .footer-sub { color: #444 !important; }
 
-/* ===========================
-   BOTÓN VOLVER ARRIBA
-=========================== */
 #volver-arriba {
     position: fixed;
     bottom: 32px;
@@ -680,9 +658,7 @@ footer p {
     display: flex;
 }
 
-/* ===========================
-   ANIMACIONES
-=========================== */
+
 @keyframes fadeUp {
     from { opacity: 0; transform: translateY(30px); }
     to   { opacity: 1; transform: translateY(0); }
@@ -714,9 +690,7 @@ footer p {
     transform: translateY(0);
 }
 
-/* ===========================
-   RESPONSIVE
-=========================== */
+
 @media (max-width: 900px) {
     .sobre-grid,
     .proyectos-grid,
